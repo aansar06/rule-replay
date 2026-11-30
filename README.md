@@ -6,6 +6,8 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
 
+**▶️ [Watch the video demo](https://drive.google.com/file/d/1CZnt3NgIxzvkKwOsiCSaz_g8aWk3PZbp/view?usp=drive_link)**
+
 ## Table of Contents
 
 - [Overview](#overview)
@@ -38,6 +40,8 @@ The current library covers **holding**, **offside**, and **false start**. It is 
 
 ## Screenshots and Demo
 
+Want to see it in motion? **[Watch the full video demo](https://drive.google.com/file/d/1CZnt3NgIxzvkKwOsiCSaz_g8aWk3PZbp/view?usp=drive_link)** for a walkthrough of choosing a rule, watching the lesson animation, and taking the quiz.
+
 ### Rule Library
 The home screen lists each rule with its best quiz score and completion status.
 
@@ -52,8 +56,6 @@ Each rule has an animation and a short explanation. This one shows Offside.
 A short multiple-choice quiz checks what you learned.
 
 ![The Offside quick quiz](docs/screenshots/quick-quiz.png)
-
-A short walkthrough video or a live demo link can also be added here when one is available.
 
 ## How It Works
 
