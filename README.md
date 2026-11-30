@@ -38,25 +38,20 @@ The current library covers **holding**, **offside**, and **false start**. It is 
 
 ## Screenshots and Demo
 
-Screenshots are not included yet. Add clear captures of the running app to `screenshots/`, then replace or update the image paths below. Capture the app itself at a readable size, and avoid browser or desktop details that reveal private information.
+### Rule Library
+The home screen lists each rule with its best quiz score and completion status.
 
-<!-- Replace these paths with your screenshots, or update them if you choose a different folder. -->
+![The Rule Library home screen showing the available football lessons](docs/screenshots/rule-library.png)
 
-| Screen | What to capture |
-| --- | --- |
-| Rule Library | `screenshots/rule-library.png` — the home screen with all three rules and progress indicators. |
-| Animated Lesson | `screenshots/animated-lesson.png` — a rule lesson with its animation and explanation visible. |
-| Quick Quiz | `screenshots/quick-quiz.png` — quiz questions and, ideally, a submitted answer/result state. |
+### Animated Lesson
+Each rule has an animation and a short explanation. This one shows Offside.
 
-When the images are in place, embed them so visitors can see the experience without cloning the project:
+![An animated lesson explaining the Offside rule](docs/screenshots/animated-lesson.png)
 
-```md
-![The Rule Library home screen showing the available football lessons](screenshots/rule-library.png)
+### Quick Quiz
+A short multiple-choice quiz checks what you learned.
 
-![An animated lesson explaining a football rule](screenshots/animated-lesson.png)
-
-![The quick quiz and its result](screenshots/quick-quiz.png)
-```
+![The Offside quick quiz](docs/screenshots/quick-quiz.png)
 
 A short walkthrough video or a live demo link can also be added here when one is available.
 
